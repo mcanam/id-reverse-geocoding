@@ -1,0 +1,23 @@
+{
+    "name": "id-reverse-geocoding",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node ."
+    },
+    "keywords": [],
+    "author": "mcanam",
+    "license": "MIT",
+    "dependencies": {
+        "@turf/bbox": "^7.3.4",
+        "@turf/boolean-point-in-polygon": "^7.3.3",
+        "@turf/helpers": "^7.3.3",
+        "@turf/truncate": "^7.3.4",
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "helmet": "^8.1.0",
+        "unzipper": "^0.12.3"
+    }
+}
